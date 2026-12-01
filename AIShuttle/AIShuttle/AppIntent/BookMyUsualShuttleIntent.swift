@@ -60,6 +60,15 @@ public struct BookMyUsualShuttleIntent: AppIntent {
         }
 
         let booked = try await ShuttleBooking.book(on: (day ?? .tomorrow).date(), using: apiClient)
+
+        // Siri on iOS 27 sometimes matches the no-day phrase and drops a
+        // spoken day ("…for Monday…" arrives as nil). If tomorrow was
+        // already booked, nothing changed, so ask for the day instead of
+        // replying with tomorrow's existing booking.
+        if day == nil, booked.alreadyBooked {
+            throw $day.needsValueError("You're already booked for tomorrow. Which day should I book?")
+        }
+
         return .result(dialog: booked.dialog, snippetIntent: booked.snippet)
     }
 }
@@ -68,6 +77,7 @@ enum ShuttleBooking {
     struct Booked {
         let dialog: IntentDialog
         let snippet: BookingSnippetIntent
+        let alreadyBooked: Bool
     }
 
     /// The intent and day are already known, so send a structured request
@@ -85,7 +95,8 @@ enum ShuttleBooking {
 
         return Booked(
             dialog: IntentDialog(stringLiteral: response.spokenConfirmation),
-            snippet: BookingSnippetIntent(bookingId: response.bookingId)
+            snippet: BookingSnippetIntent(bookingId: response.bookingId),
+            alreadyBooked: response.alreadyBooked
         )
     }
 }

@@ -166,6 +166,8 @@ to leave behind.
   Monday with Clear Path." Expected: "Done. You're on the 7:15 AM shuttle
   on Monday, arriving at Office by 8:00 AM. That's your usual: you took it
   on 4 of your last 5 Mondays."
+- If Siri drops the day: it asks "You're already booked for tomorrow.
+  Which day should I book?" → say "Monday". Count it as a Siri miss.
 - After: next Monday 7:15 booked.
 
 ### Step 5 · Pin and unpin (slide 7) · No AI
