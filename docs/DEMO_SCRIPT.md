@@ -933,16 +933,21 @@ NEXT: (move to the last slide, the 429 joke; take questions there)
 
 Slide: `questions` · Time: questions
 
-On the slide, styled as an API rate-limit error: “Usage limit reached”
-(top left), “429” (top right), “ANY QUESTIONS?”, “Token limit exceeded.
-You’ve used all your free tokens.”, an “Upgrade to PRO” button, “Subscribe
-now to unlock Q&A.”, and “Unlimited questions. Hallucinations may apply.”
+On the slide, styled as a premium paywall: “Usage limit reached” (top
+left), “429” (top right), “Clear Path PRO”, “ANY QUESTIONS?”, “Token limit
+exceeded. You’ve used all your free tokens. Upgrade to keep asking.”, three
+plans (Free: 0 questions left; PRO, most popular: ₹1 / question, follow-ups
+included; Enterprise: contact sales, “It’s me. I’m standing right here.”),
+an “Upgrade to PRO” button, a “Scan to unlock Q&A” card with my real Google
+Pay QR code, and “Unlimited questions. Hallucinations may apply. Cancel
+anytime by asking a question.”
 
-DO: show the slide and pause; let the room read it.
+DO: show the slide and pause; let the room read it, including the QR code.
 
-SAY (deadpan, then smile): “I’m afraid you’ve hit the free tier. … Fine,
-this one’s on the house. Any questions?” Stay on this slide for
-questions.
+SAY (deadpan, then smile): “I’m afraid you’ve hit the free tier. PRO is
+one rupee per question, follow-ups included, and the QR code is real, so
+feel free. … Fine, this one’s on the house. Any questions?” Stay on this
+slide for questions.
 
 Prepared answers:
 - Why Gemini? Free tier and measured latency; in production the
