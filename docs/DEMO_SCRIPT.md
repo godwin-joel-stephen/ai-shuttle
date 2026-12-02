@@ -934,18 +934,18 @@ NEXT: (move to the last slide, the 429 joke; take questions there)
 Slide: `questions` · Time: questions
 
 On the slide, styled as a premium paywall: “Usage limit reached” (top
-left), “429” (top right), “Clear Path PRO”, “ANY QUESTIONS?”, “Token limit
-exceeded. You’ve used all your free tokens. Upgrade to keep asking.”, three
-plans (Free: 0 questions left; PRO, most popular: ₹1 / question, follow-ups
+left), “429” (top right), “Subscription”, “ANY QUESTIONS?”, “Token limit
+exceeded. You’ve used all your free tokens. Upgrade to ask doubts.”, three
+plans (Free: 0 questions left; PRO, most popular: ₹10 / question, follow-ups
 included; Enterprise: contact sales, “It’s me. I’m standing right here.”),
-an “Upgrade to PRO” button, a “Scan to unlock Q&A” card with my real Google
-Pay QR code, and “Unlimited questions. Hallucinations may apply. Cancel
-anytime by asking a question.”
+an “Upgrade to PRO” button, a “Scan to pay” card with my real Google Pay
+QR code and “No refunds.”, and “Unlimited questions. Hallucinations may
+apply. Cancel anytime by asking a question.”
 
 DO: show the slide and pause; let the room read it, including the QR code.
 
 SAY (deadpan, then smile): “I’m afraid you’ve hit the free tier. PRO is
-one rupee per question, follow-ups included, and the QR code is real, so
+ten rupees per question, follow-ups included, and the QR code is real, so
 feel free. … Fine, this one’s on the house. Any questions?” Stay on this
 slide for questions.
 
