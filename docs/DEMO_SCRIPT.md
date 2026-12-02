@@ -453,7 +453,7 @@ Path.” Siri: “What would you like Clear Path to do?” → “Should I leave
 now?” Expected: before r = 8.5, **“No”** with about (17 − 2r) minutes
 until I should leave (about 3–5 minutes); from r = 8.5 to about 13,
 **“Yes”**. It ends with the weather: an umbrella tip if rain is likely,
-otherwise “It’s clear, so you won’t need an umbrella”.
+otherwise “The weather is clear, so you won’t need an umbrella”.
 
 SAY: “‘Should I leave now?’ isn’t an action with a parameter. It’s a
 question that combines several facts: where the new shuttle is, how long
