@@ -60,7 +60,7 @@ providing server so the app labels them "· via weather MCP server".
 When the weather tool ran but the final reply doesn't mention the weather
 (Flash-Lite often skips it on dry days), `with_weather` in
 `assistant_graph.py` appends one umbrella sentence built from the tool
-result ("It's clear, so you won't need an umbrella" / "Rain is likely …").
+result ("The weather is clear, so you won't need an umbrella" / "Rain is likely …").
 
 ## On-device routing (F14)
 

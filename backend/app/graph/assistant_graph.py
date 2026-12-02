@@ -120,7 +120,7 @@ Rules:
   the pickup_coordinates for "should I leave now". If it's raining or the
   rain chance is 50% or more, suggest an umbrella and leaving a couple of
   minutes earlier. Otherwise say briefly that the weather is dry, naming
-  the conditions (for example "It's clear, so you won't need an
+  the conditions (for example "The weather is clear, so you won't need an
   umbrella").
 - If the shuttle is late and faster_alternative is present, mention it
   and offer to move the booking (change_booking_shuttle).
@@ -154,8 +154,8 @@ def weather_sentence(weather: dict) -> str | None:
     if wet:
         return f"Rain is likely ({chance}% in the next two hours), so take an umbrella."
     if conditions == "unknown":
-        return "It's dry, so you won't need an umbrella."
-    return f"It's {conditions}, so you won't need an umbrella."
+        return "The weather is dry, so you won't need an umbrella."
+    return f"The weather is {conditions}, so you won't need an umbrella."
 
 
 def with_weather(response: AIMessage, messages: Sequence) -> AIMessage:
