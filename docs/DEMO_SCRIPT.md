@@ -490,6 +490,9 @@ NEXT: “I asked that through Siri. What if I continue in the app?”
 
 Slide: `memory` · Badge: Cloud AI + On-device AI · Time: 2.5 min
 
+DO 0 (while saying slide 12's NEXT line): T2: `python -m scripts.demo_trip
+--stop`; Where's my shuttle → trip mode off. Slide 15 needs the simulation
+stopped, or the planner rejects tomorrow's 7:15 as too soon to catch.
 DO 1: App → **Ask Clear Path**. Expected: the Siri question and answer
 are there, with “Checked the weather · via weather MCP server”.
 DO 2: Type “What do I have booked?” → reply labelled **On device · Apple

@@ -110,6 +110,9 @@ and an in-app reminder toggle (iOS notification settings cover it).
   "Shuttles don't run on Sundays" (day dropped → tomorrow). The intent now
   asks "Which day?" when the day is missing and tomorrow is a weekend, and
   logs the received day (Console.app, category `Siri`).
+  2026-12-01 rehearsal: "…for Monday…" spoken arrived with no day and
+  returned tomorrow's existing 7:30. The intent now also asks "Which day?"
+  when no day was given and tomorrow was already booked (nothing changes).
 - 2026-11-07: Flash-Lite once replied with the bare text
   `ValueOfget_commute_habits` after a tool call, and Siri read it out. The
   agent now treats a reply that names a tool or is a lone identifier as a

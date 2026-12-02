@@ -217,9 +217,15 @@ class TrackingService:
         simulation = self._simulation(status.booking.id)
         waiting = status.phase in (TripPhase.SCHEDULED, TripPhase.APPROACHING)
 
+        # Where the rider is now only matters for a trip happening now (a
+        # simulation replays one as now). For a later day it would make
+        # every shuttle "too soon to catch" whenever the phone is far from
+        # the stop, e.g. planning tomorrow just after trip mode.
+        happening_now = simulation is not None or status.booking.booking_date == clock.now().date()
+
         if simulation is not None and simulation.walk_minutes is not None:
             walk = simulation.walk_minutes
-        elif location and clock.now() - location.updated_at <= LOCATION_FRESH_FOR:
+        elif happening_now and location and clock.now() - location.updated_at <= LOCATION_FRESH_FOR:
             walk = walking_minutes(
                 (location.latitude, location.longitude),
                 status.geometry.pickup,

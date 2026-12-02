@@ -289,3 +289,17 @@ def test_simulated_walk_overrides_gps(tracking, booking, user_id):
     # 20 minutes to pickup - 4 walking - 5 buffer.
     assert status.walk_minutes == 4
     assert status.leave_in_minutes == 11
+
+
+def test_gps_is_ignored_for_a_later_day(tracking, booking_service, booking, user_id, shuttles):
+    # Phone far from the (illustrative) route, location fresh, no
+    # simulation: tomorrow's walk must not come from where the phone is now,
+    # or the planner rules out every shuttle ("leaves too soon to catch").
+    tracking.update_location(user_id, 13.08, 80.27)
+
+    assert tracking.status(user_id, booking.id).walk_minutes is None
+
+    from datetime import time
+    from app.services.trip_planner import TripGoal, TripPlanner
+    plan = TripPlanner(booking_service, tracking).plan(user_id, [TOMORROW], TripGoal(arrive_by=time(8, 0)))[0]
+    assert plan.chosen.shuttle.departure_time == time(7, 15)

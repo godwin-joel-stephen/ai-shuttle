@@ -166,6 +166,8 @@ to leave behind.
   Monday with Clear Path." Expected: "Done. You're on the 7:15 AM shuttle
   on Monday, arriving at Office by 8:00 AM. That's your usual: you took it
   on 4 of your last 5 Mondays."
+- If Siri drops the day: it asks "You're already booked for tomorrow.
+  Which day should I book?" → say "Monday". Count it as a Siri miss.
 - After: next Monday 7:15 booked.
 
 ### Step 5 · Pin and unpin (slide 7) · No AI
@@ -231,7 +233,7 @@ to leave behind.
   straight to step 11.
 - If there's no Rebook: the delay came too late; say it's correct
   behaviour, and step 11 answers for the 7:30.
-- (Trip mode stays on; stop it after the talk, section 5.)
+- (Trip mode stays on through step 11; stop it before step 12.)
 
 ### Step 11 · "Should I leave now?" with MCP weather (slide 12) · Cloud AI
 - Before: within a few minutes of the Rebook (ideally r ≈ 6–7).
@@ -244,6 +246,11 @@ to leave behind.
 - If slow: free tier; 8 s per attempt, then fallback; count it.
 
 ### Step 12 · Chat: shared conversation, then on device (slide 13) · Cloud AI + On-device AI
+- Before (while saying slide 12's NEXT line): **T2:** `python -m scripts.demo_trip
+  --stop`; phone → Where's my shuttle → trip mode off; dismiss the Live
+  Activity. Required for step 14: while the simulation runs the planner
+  treats it as happening now and rejects tomorrow's 7:15 ("too soon to
+  catch"). Bookings don't change.
 - Show: app → **Ask Clear Path**: the Siri question is there with "Checked
   the weather · via weather MCP server". Type "What do I have booked?" →
   **On device · Apple Intelligence**. Then "Move Monday earlier" → next
