@@ -381,7 +381,7 @@ def test_dry_weather_is_added_when_the_model_leaves_it_out(client, user_id):
     data = send(client, user_id, "Should I leave now?").json()
 
     assert data["reply"] == (
-        "Yes. Head out now for the 4-minute walk. It's clear, so you won't need an umbrella."
+        "Yes. Head out now for the 4-minute walk. The weather is clear, so you won't need an umbrella."
     )
 
 

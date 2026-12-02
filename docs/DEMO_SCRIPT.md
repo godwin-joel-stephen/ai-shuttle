@@ -453,7 +453,7 @@ Path.” Siri: “What would you like Clear Path to do?” → “Should I leave
 now?” Expected: before r = 8.5, **“No”** with about (17 − 2r) minutes
 until I should leave (about 3–5 minutes); from r = 8.5 to about 13,
 **“Yes”**. It ends with the weather: an umbrella tip if rain is likely,
-otherwise “It’s clear, so you won’t need an umbrella”.
+otherwise “The weather is clear, so you won’t need an umbrella”.
 
 SAY: “‘Should I leave now?’ isn’t an action with a parameter. It’s a
 question that combines several facts: where the new shuttle is, how long
@@ -933,16 +933,21 @@ NEXT: (move to the last slide, the 429 joke; take questions there)
 
 Slide: `questions` · Time: questions
 
-On the slide, styled as an API rate-limit error: “Usage limit reached”
-(top left), “429” (top right), “ANY QUESTIONS?”, “Token limit exceeded.
-You’ve used all your free tokens.”, an “Upgrade to PRO” button, “Subscribe
-now to unlock Q&A.”, and “Unlimited questions. Hallucinations may apply.”
+On the slide, styled as a premium paywall: “Usage limit reached” (top
+left), “429” (top right), “Subscription”, “ANY QUESTIONS?”, “Token limit
+exceeded. You’ve used all your free tokens. Upgrade to ask doubts.”, three
+plans (Free: 0 questions left; PRO, most popular: ₹10 / question, follow-ups
+included; Enterprise: contact sales, “It’s me. I’m standing right here.”),
+an “Upgrade to PRO” button, a “Scan to pay” card with my real Google Pay
+QR code and “No refunds.”, and “Unlimited questions. Hallucinations may
+apply. Cancel anytime by asking a question.”
 
-DO: show the slide and pause; let the room read it.
+DO: show the slide and pause; let the room read it, including the QR code.
 
-SAY (deadpan, then smile): “I’m afraid you’ve hit the free tier. … Fine,
-this one’s on the house. Any questions?” Stay on this slide for
-questions.
+SAY (deadpan, then smile): “I’m afraid you’ve hit the free tier. PRO is
+ten rupees per question, follow-ups included, and the QR code is real, so
+feel free. … Fine, this one’s on the house. Any questions?” Stay on this
+slide for questions.
 
 Prepared answers:
 - Why Gemini? Free tier and measured latency; in production the
